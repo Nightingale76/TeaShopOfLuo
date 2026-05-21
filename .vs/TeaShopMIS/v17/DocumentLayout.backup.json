@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|e:\\program\\vs\u9879\u76EE\\teashopmis\\frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|e:\\program\\vs\u9879\u76EE\\teashopmis\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|e:\\program\\vs\u9879\u76EE\\teashopmis\\frm_userinfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_userinfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|e:\\program\\vs\u9879\u76EE\\teashopmis\\frm_teainfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_teainfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|e:\\program\\vs\u9879\u76EE\\teashopmis\\frm_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|e:\\program\\vs\u9879\u76EE\\teashopmis\\frm_memberinfoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_memberinfoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|e:\\program\\vs\u9879\u76EE\\teashopmis\\frm_memberinfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_memberinfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|e:\\program\\vs\u9879\u76EE\\teashopmis\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|e:\\program\\vs\u9879\u76EE\\teashopmis\\frm_playmusic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_playmusic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\frm_teainfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_teainfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|e:\\program\\vs\u9879\u76EE\\teashopmis\\frm_teainfoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_teainfoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\frm_teainfoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_teainfoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\frm_memberinfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_memberinfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\frm_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{254ACE33-678E-4094-87E1-5765F2A32331}|TeaShopMIS.csproj|solutionrelative:frm_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Frm_UserInfoManage.cs",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_UserInfoManage.cs",
+              "RelativeDocumentMoniker": "Frm_UserInfoManage.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_UserInfoManage.cs",
+              "RelativeToolTip": "Frm_UserInfoManage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:17:42.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Frm_Order.cs",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Order.cs",
+              "RelativeDocumentMoniker": "Frm_Order.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Order.cs",
+              "RelativeToolTip": "Frm_Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:17:29.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Frm_MemberInfoQuery.cs",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_MemberInfoQuery.cs",
+              "RelativeDocumentMoniker": "Frm_MemberInfoQuery.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_MemberInfoQuery.cs",
+              "RelativeToolTip": "Frm_MemberInfoQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:17:27.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Frm_MemberInfoManage.cs",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_MemberInfoManage.cs",
+              "RelativeDocumentMoniker": "Frm_MemberInfoManage.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_MemberInfoManage.cs",
+              "RelativeToolTip": "Frm_MemberInfoManage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:17:25.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Frm_Login.cs",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Login.cs",
+              "RelativeDocumentMoniker": "Frm_Login.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Login.cs",
+              "RelativeToolTip": "Frm_Login.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAswE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:17:16.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Frm_Login.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Login.cs",
+              "RelativeDocumentMoniker": "Frm_Login.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Login.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Frm_Login.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:17:11.729Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Frm_PlayMusic.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_PlayMusic.cs",
+              "RelativeDocumentMoniker": "Frm_PlayMusic.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_PlayMusic.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Frm_PlayMusic.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T03:29:35.4Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Frm_TeaInfoManage.cs",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_TeaInfoManage.cs",
+              "RelativeDocumentMoniker": "Frm_TeaInfoManage.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_TeaInfoManage.cs",
+              "RelativeToolTip": "Frm_TeaInfoManage.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAQwBgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T03:29:28.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Frm_TeaInfoQuery.cs",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_TeaInfoQuery.cs",
+              "RelativeDocumentMoniker": "Frm_TeaInfoQuery.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_TeaInfoQuery.cs",
+              "RelativeToolTip": "Frm_TeaInfoQuery.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAuwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T03:27:37.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Frm_TeaInfoManage.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_TeaInfoManage.cs",
+              "RelativeDocumentMoniker": "Frm_TeaInfoManage.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_TeaInfoManage.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Frm_TeaInfoManage.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T03:24:00.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Frm_MemberInfoManage.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_MemberInfoManage.cs",
+              "RelativeDocumentMoniker": "Frm_MemberInfoManage.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_MemberInfoManage.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Frm_MemberInfoManage.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T03:23:56.627Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Frm_Main.cs",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Main.cs",
+              "RelativeDocumentMoniker": "Frm_Main.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Main.cs",
+              "RelativeToolTip": "Frm_Main.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAQwIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T02:16:59.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Frm_TeaInfoQuery.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_TeaInfoQuery.cs",
+              "RelativeDocumentMoniker": "Frm_TeaInfoQuery.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_TeaInfoQuery.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Frm_TeaInfoQuery.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T02:12:04.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Frm_Main.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Main.cs",
+              "RelativeDocumentMoniker": "Frm_Main.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Main.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Frm_Main.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T02:11:51.361Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Frm_Order.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Order.cs",
+              "RelativeDocumentMoniker": "Frm_Order.cs",
+              "ToolTip": "E:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Order.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Frm_Order.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T02:11:43.237Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

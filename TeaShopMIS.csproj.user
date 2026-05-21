@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Frm_BusinessChart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_ChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_MemberInfoManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_MemberInfoQuery.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_Order.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_OrderInfoQuery.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_PlayMusic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_TeaInfoManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_TeaInfoQuery.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_TeaPriceManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_UserInfoManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

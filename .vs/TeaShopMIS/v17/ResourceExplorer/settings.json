@@ -1,0 +1,33 @@
+{
+  "ShowEmptyProjects": false,
+  "SelectedGroups": [
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_UserInfoManage.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_PlayMusic.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_TeaPriceManage.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_TeaInfoManage.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_MemberInfoQuery.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Main.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_TeaInfoQuery.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_OrderInfoQuery.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Order.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_ChangePassword.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_Login.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_BusinessChart.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Properties\\Resources.resx",
+    "D:\\Program\\vs\u9879\u76EE\\TeaShopMIS\\Frm_MemberInfoManage.resx"
+  ],
+  "ExpandedProjects": [],
+  "EnableSpellChecker": false,
+  "ColumnOrder": [
+    "name",
+    "type",
+    "neutral-value",
+    "neutral-comment",
+    "file-path",
+    "file-name"
+  ],
+  "VisibleColumnKeys": [
+    "name",
+    "neutral-value"
+  ]
+}
